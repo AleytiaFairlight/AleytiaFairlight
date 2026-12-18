@@ -53,8 +53,9 @@ I’m  Tech maniac, Writer, Anime Lover and Streamer. Jock of many trades master
 
 ## 💻 Working Environment
 
-![Windows 11 Pro](https://img.shields.io/badge/Windows%2010%20Pro-00adef?style=flat-square&logo=windows&logoColor=ffffff)
-![Ubuntu 22.04](https://img.shields.io/badge/Linux_Mint%2022.04-87CF3E?style=flat-square&logo=linux-mint&logoColor=ffffff)
+![Windows 11 Pro](https://img.shields.io/badge/Windows%2011%20Pro-00adef?style=flat-square&logo=windows&logoColor=ffffff)
+![Debian 12](https://img.shields.io/badge/Debian%2012-A80030?style=flat-square&logo=debian&logoColor=ffffff)
+![Debian 13](https://img.shields.io/badge/Debian%2013-A80030?style=flat-square&logo=debian&logoColor=ffffff)
 ![Android 10](https://img.shields.io/badge/Android%2010-3DDC84?style=flat-square&logo=android&logoColor=ffffff)
 
 
